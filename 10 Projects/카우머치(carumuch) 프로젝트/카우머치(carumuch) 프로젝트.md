@@ -61,6 +61,6 @@ tags:
 - [[docs/notes/AI Code Review|AI Code Review]]
 - [[docs/notes/JWT 개선|JWT 개선]]
 - [[docs/notes/다중 조건 페이징 쿼리 성능 개선|다중 조건 페이징 쿼리 성능 개선]]
-
+- [[docs/복합 인덱스 설계|복합 인덱스 설계]]
 #### ADR
 - [[docs/견적 검색 통합 테스트에서 DB에 저장된 생성 시각으로 커서를 검증하기|견적 검색 통합 테스트에서 DB에 저장된 생성 시각으로 커서를 검증하기]]
